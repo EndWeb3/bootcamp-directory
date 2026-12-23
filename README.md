@@ -13,8 +13,10 @@ A React app that displays bootcamp students as reusable cards, with a live searc
 
 ## Run Locally
 
+```
 npm install
 npm run dev
+```
 
 ## Built With
 
