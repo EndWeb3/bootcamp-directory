@@ -1,16 +1,24 @@
-# React + Vite
+# 🎓 CSEC Bootcamp Directory
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React app that displays bootcamp students as reusable cards, with a live search by name or course.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Reusable components: Header, SearchBar, StudentCard, StudentList
+- Student data passed to cards with props
+- `useState` for the student list and the search input
+- Live search/filter by name or course as you type
+- Cards rendered dynamically with `map()`
+- Responsive design with CSS Grid
 
-## React Compiler
+## Run Locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+npm install
+npm run dev
 
-## Expanding the Oxlint configuration
+## Built With
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React + Vite
+- CSS
+
+Developer: Nahom
